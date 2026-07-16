@@ -1,0 +1,19 @@
+{
+  "firstProduct": {
+    "name": "Cary Low Rise Slouchy Wide Leg Jeans",
+    "size": "24",
+    "quantity": "1",
+    "updatedQuantity": "2"
+  },
+
+  "secondProduct": {
+    "name": "Kat Low Rise Straight Cropped Jeans",
+    "size": "24",
+    "quantity": "1"
+  },
+
+  "quantityUpdate": {
+    "increaseTo": "4",
+    "decreaseTo": "2"
+  }
+}

@@ -1,0 +1,27 @@
+{
+    "productDetails": {
+        "name": "Roma Linen Dress",
+        "price": "₹ 28,700",
+        "description": "How dreamy. The Roma Linen Dress is a sleeveless midi dress with a square neckline and hook and eye closure at the bust. In case of keeping up appearances.",
+        "galleryImageCount": 6,
+        "availableColorCount": 5,
+        "selectableSizeCount": 7,
+        "unselectableSizeCount": 0
+    },
+
+    "addToBag": {
+        "color": "Black",
+        "size": "10",
+        "productName": "Roma Linen Dress"
+    },
+
+    "hoverProduct": {
+        "productName": "Cary Low Rise Slouchy Wide Leg Jeans",
+        "quickAddSize": "26",
+        "color": "Mahi"
+    },
+
+    "favorites": {
+        "productName": "Allissa Dress"
+    }
+}

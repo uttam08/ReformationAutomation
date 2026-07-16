@@ -1,0 +1,47 @@
+{
+  "product": {
+    "name": "Cary Low Rise Slouchy Wide Leg Jeans",
+    "quantity": "1"
+  },
+
+  "shipping": {
+    "addressName": "MyAddress",
+    "firstName": "Uttam",
+    "lastName": "PD",
+    "address1": "House No 1, Goa",
+    "address2": "",
+    "city": "Margao",
+    "zipCode": "123456",
+    "phone": "9999999999",
+    "country": "India",
+    "email": "uttamraj08+0010@gmail.com"
+  },
+
+  "emptyShipping": {
+    "addressName": "",
+    "firstName": "",
+    "lastName": "",
+    "address1": "",
+    "address2": "",
+    "city": "",
+    "zipCode": "",
+    "phone": ""
+  },
+
+  "payment": {
+    "cardNumber": "123",
+    "expiryMonth": "01",
+    "expiryYear": "2028",
+    "cvv": "123"
+  },
+
+  "validationMessages": {
+    "firstName": "First Name is required",
+    "lastName": "Last Name is required",
+    "address1": "Address Line 1 is required",
+    "city": "City / Suburb is required",
+    "zipCode": "Zip / Postcode is required",
+    "phone": "Mobile Phone is required",
+    "invalidCard": "Card number is not valid."
+  }
+}

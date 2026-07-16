@@ -1,0 +1,51 @@
+{
+  "menu": [
+    {
+      "name": "new",
+      "heading": "new"
+    },
+    {
+      "name": "clothing",
+      "heading": "clothing"
+    },
+    {
+      "name": "dresses",
+      "heading": "dresses"
+    },
+    {
+      "name": "tops",
+      "heading": "tops"
+    },
+    {
+      "name": "jeans",
+      "heading": "jeans"
+    },
+    {
+      "name": "sweaters",
+      "heading": "sweaters"
+    },
+    {
+      "name": "weddings",
+      "heading": "wedding and party dresses"
+    },
+    {
+      "name": "shoes",
+      "heading": "shoes"
+    },
+    {
+      "name": "accessories",
+      "heading": "accessories"
+    }
+  ],
+
+  "pages": [
+    "/collections/vacation-time",
+    "/accessories",
+    "/shoes/best-of-shoes"
+  ],
+
+  "home": {
+    "url": "/",
+    "title": "Sustainable Women's Clothing and Accessories | Reformation"
+  }
+}

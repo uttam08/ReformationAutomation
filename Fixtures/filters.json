@@ -1,0 +1,54 @@
+{
+    "sizeFilterClothing": {
+        "type": "size",
+        "category": "clothing",
+        "value": "XL"
+    },
+
+    "sizeFilterDenim": {
+        "type": "size",
+        "category": "denim",
+        "value": "32"
+    },
+
+    "washFilter": {
+        "type": "wash",
+        "category": "",
+        "value": "Printed"
+    },
+
+    "riseFilter": {
+        "type": "rise",
+        "category": "",
+        "value": "Mid Rise"
+    },
+
+    "legFilter": {
+        "type": "leg",
+        "category": "",
+        "value": "Relaxed"
+    },
+
+    "fabricFilter": {
+        "type": "fabric",
+        "category": "",
+        "value": "Rigid Denim"
+    },
+
+    "sustainabilityFilter": {
+        "type": "sustainability",
+        "category": "",
+        "value": "Recycled material"
+    },
+
+    "inStoreAvailability": {
+        "zipCode": "10001",
+        "distance": "50"
+    }
+}
+
+
+
+
+
+

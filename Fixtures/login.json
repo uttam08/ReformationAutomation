@@ -1,0 +1,14 @@
+{
+  "messages": {
+    "welcome": "Oh hi,",
+    "accountExists": "This email is already associated with an account.",
+    "loginError": "Invalid login or password. Remember that password is case-sensitive."
+  },
+
+  "validation": {
+    "emailRequired": "This field is required.",
+    "confirmEmailRequired": "This field is required.",
+    "passwordRequired": "Error - A minimum of 7 characters required",
+    "confirmPasswordRequired": "This field is required."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "NewUser": {
+    "email": "uttamraj08+0012@gmail.com",
+    "password": "1234567"
+  },
+
+  "validUser": {
+    "email": "uttamraj08+0010@gmail.com",
+    "password": "1234567"
+  },
+
+  "invalidUser": {
+    "email": "abc@abc.com",
+    "password": "123"
+  },
+
+  "emptyUser": {
+    "email": "",
+    "password": ""
+  }
+}

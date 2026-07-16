@@ -1,0 +1,18 @@
+{
+    "validSearch": {
+        "keyword": "denim",
+        "expectedResultText": "search results for \"denim\""
+    },
+
+    "products": {
+        "primaryProduct": {
+            "name": "Theo Low Rise 2.5 Pull On Denim Shorts",
+            "index": 5
+        },
+
+        "secondaryProduct": {
+            "name": "June 2 In Low Rise Denim Short",
+            "index": 0
+        }
+    }
+}
